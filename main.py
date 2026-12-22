@@ -1,6 +1,6 @@
 """Strangest Gift Tag entry.
 
-Draft A (first write):
+Draft A (first write, 111 chars):
 To: Neighbors, sorry our inflatable Santa is on your roof again,
 he will pay rent in hot cocoa. From: Number 12
 
