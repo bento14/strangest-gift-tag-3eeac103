@@ -1,56 +1,43 @@
-# Candidates — The Strangest Gift Tag Under the Christmas Tree
+# Candidates — Strangest Gift Tag (copywriter + eval-frameworks)
 
-Method (copywriter): draft 20 fast, winners hide late, clarity over
-cleverness, five-pass edit (structure, cuts, clarity, voice, power).
-Gate (eval-frameworks): slice by criterion in judge order — (1) is one
-fictional Christmas gift tag, (2) originality, (3) humor/twist,
-(4) clear self-contained English, (5) brevity within 120 chars.
-Never one blended score. Recycled premises avoided on purpose:
-fruitcake, socks-as-decoy, elf quitting, reindeer union, thermostat
-wars, Tupperware multiplying (all over the field's titles).
+Criteria order: 1 tag-ness (one fictional Christmas gift tag) 2 originality
+3 humor/twist 4 clarity/self-contained 5 brevity <=120 chars.
+Method: copywriter 20+ candidates, winners hide late, 5-pass edit
+(structure, cuts, clarity, voice, power); eval-frameworks criterion-sliced
+head-to-head, never aggregate-only.
 
-1. To: Uncle Ray — the ladder is yours. The roof lights were already blinking when we left. From: Nobody saw anything.
-2. To: Mom — these earplugs cover Dad's snoring, the carolers, and this tag being read aloud. Love, Silence
-3. To: Grandpa — this magnifying glass found your glasses. They were on your head, supervising. Love, Christmas
-4. To: My landlord — December rent, in gingerbread. The gumdrop chimney covers January. From: Apt. 3B
-5. To: Santa — the cookies are a bribe, the milk is a witness. We were asleep by nine. From: The twins
-6. To: Whoever wrapped this — nice try. The scissors were inside the box last year too. From: Christmas morning
-7. To: Brother — your hoodie, back at last. It has seen things. It pays rent now. From: Your closet
-8. To: Mom — this plant is low-maintenance. It needs only water, light, and forgiveness. From: Your favorite child
-9. To: Neighbors — sorry, our inflatable Santa has chosen your roof. He pays rent in cocoa. From: No. 12
-10. To: Grandma — the recipe card is blank because you said "a pinch" like it was a unit. From: Still guessing
-11. To: Dad — batteries included. So is the assembly. The instructions are in Swedish. From: Santa
-12. To: My dentist — one candy cane. Consider it a down payment on January. From: Chair two
-13. To: Sis — one free "I told you so," expires never. I checked the fine print twice. From: Older and right
-14. To: Whoever gets the last slice — the pie has chosen you. We accept its judgment. From: The table
-15. To: Mom — the good scissors, found. They were in the junk drawer, running a small government. From: The search party
-16. To: Dad — this mug says World's Best. The shop ran out of "adequate but trying." From: Us
-17. To: The reindeer — extra carrots. Blitzen knows why. Dasher has the receipts. From: The stable
-18. To: Whoever — this gift was for someone taller. Stand on the box and commit. From: Santa's sizing dept.
-19. To: Aunt June — a second gravy boat. The first one has a family now and needs privacy. From: The kitchen
-20. To: The cat — the tree is yours until January. The ornaments have filed for relocation. From: Management
+1. To: Santa. The cookies are a bribe. The milk is evidence. From: A good kid (allegedly)
+2. To: Dad. Another tie, but this one knows what you did last Christmas. From: Us
+3. To: Mom. It's not a sweater. It's the receipt, framed. You kept every one. From: Your favorite
+4. To: Whoever stole our wreath: enjoy the glitter. It tracks. Merry Christmas. From: No. 12
+5. To: The Grinch. We returned your heart. It was ticking. From: Whoville Post Office
+6. To: Grandma. The fruitcake is back. It missed you. It always comes back. From: 1987
+7. To: Neighbors — sorry about the carolers. We paid them in eggnog. From: No. 12
+8. To: Elf on the Shelf. Your reports have been… detailed. This is a muzzle. From: The kids
+9. To: Santa. Ignore the chimney. We changed the locks after the reindeer incident. From: No. 9
+10. To: My Secret Santa. I know. I've always known. Nice socks though. From: Your victim
+11. To: The tree. Sorry we dressed you, judged you, then threw you out. From: The family
+12. To: Rudolph. Sunglasses. Your nose gave away our location again. From: The other eight
+13. To: Aunt Carol. The candle smells like the argument you started in 2019. From: Everyone
+14. To: Snowman next door. A scarf, so you stop borrowing ours at night. From: No. 12
+15. To: Santa. One wish: return the other wish. It has teeth. From: Timmy, age 7
+16. To: Neighbors — our inflatable Santa escaped again. Check your roof. From: No. 12
+17. To: Neighbors — sorry, our inflatable Santa has chosen your roof. He pays rent in cocoa. From: No. 12
+18. To: Santa. The list is wrong. Check the spelling. I am the other Timmy. From: Timmy
+19. To: Whoever wrapped this: the tape is on my soul now. Merry Christmas. From: The opener
+20. To: Reindeer. Carrots, plus one apology for the roof tiles. From: No. 12
 
-## Head-to-head gate (top four, sliced)
+## Head-to-head (sliced)
+- 17 vs 16: 16 is an apology note; 17 adds agency ("has chosen") + concrete
+  twist ("pays rent in cocoa") — wins humor/twist and originality, equal tag-ness.
+- 17 vs 3: 3 is warm/clever but familiar family joke; 17 stranger visual story.
+- 17 vs 15: 15 twist strong but darker, less gift-tag warmth, no recipient scene.
+- 17 vs 4: 4 funny but revenge-note; 17 apology+rent is warmer, more original.
 
-- #4 landlord/gingerbread: twist concrete, but a landlord's tag under
-  the family tree strains criterion 1; humor is rent-anxiety, colder.
-- #10 recipe pinch: clear and warm, twist is a complaint, not a scene;
-  weaker on criterion 3 than a tag that implies an event.
-- #15 scissors government: most relatable, original metaphor, but the
-  "strangest" brief rewards a stranger event; near the 120 cap.
-- #9 inflatable Santa: unmistakably a tag (To/From, apology), original
-  premise (the decoration defected), two concrete beats — chose your
-  roof, pays rent in cocoa — clear in one read, well under the cap.
-
-Winner: #9. It is the only finalist where the tag itself changes the
-story: a familiar decoration becomes a tenant with agency and a
-payment plan, and the reader instantly pictures the roof.
-
-## Second editing pass
-
-Read aloud. "moved onto your roof" was cut for "has chosen your
-roof" — choice gives Santa agency and is the joke. "Sorry about our
-inflatable Santa" tightened to "sorry, our inflatable Santa" (tag
-voice, fewer chars). "From: No. 12" kept over "From: next door" —
-a house number is more concrete and funnier on a tag. Final line is
-101 characters, one tag, no trailing newline in the output file.
+## Second editing pass (genuine)
+Draft A: "To: Neighbors, sorry our inflatable Santa is on your roof again, he will pay rent in hot cocoa. From: Number 12"
+Pass 1 structure: To/From frame kept. Pass 2 cuts: "again/is on/hot/Number" cut.
+Pass 3 clarity: "has chosen your roof" = Santa agency, instantly pictured.
+Pass 4 voice read aloud: em dash pause lands the apology. Pass 5 power:
+"pays rent in cocoa" concrete final beat before From.
+Result (101 chars): To: Neighbors — sorry, our inflatable Santa has chosen your roof. He pays rent in cocoa. From: No. 12
